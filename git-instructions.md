@@ -12,3 +12,5 @@ $git status
 $git add .
 $git commit -m "commit message " 
 $git push --set-upstream origin myfeature 
+
+after pushing your branch up do a pull request 
