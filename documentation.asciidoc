@@ -1,0 +1,8 @@
+documentation for project 👍 
+
+Data Sources : 
+gold prices
+https://www.macrotrends.net/1333/historical-gold-prices-100-year-chart
+dow prices
+https://stooq.com/q/d/?s=^dji
+
