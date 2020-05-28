@@ -1,72 +1,48 @@
-Welcome to the pandemicgoldprices wiki!
+Welcome to the "pandemicgoldprices" Wiki!
 
-Get availabilities of everyone . 
+First, let's get everyone's availabilities.
 
-I think we can get too caught up in the economics here. 
-I think our goal should be presenting as much relevant data from different sources
-The reader can decide 
+I think that we can get too caught up in the economics here... 
+I think that our goal should be presenting as much relevant data from different sources.
 
-Growth of dow versus growth of gold 
+The reader can decide.
+
+Growth of DOW versus Growth of Gold 
 https://www.macrotrends.net/2608/gold-price-vs-stock-market-100-year-chart
-Gold underperforms the DOW on a return basis long term but is it a good hedge 
+Analysis: Long-term, Gold underperforms the DOW on a return basis but is it a good hedge.
 
-Compile data 
-Sources : 
-Get pandemic data 
+Compile data
+Sources: 
+Get pandemic data
 
-Store the data in a DB 
-Mongo DB
-Python store data ( database.py) - load CSV files into mongo as one big table
-Lots of rows { date: 01/01/1250 , goldprice:  23.50   , Dowprice:  16.50 , altgoldmeasure : 23 }
-Python retrieve data (database.py) 
+Per the project requirement, we will store the data in a database. MongoDB is our database of choice, because the data we have is non-relational.
+We will also store and retrieve the data in a Python file - database.py - loading the CSV files into MongoDB as one big table.
+There are lots of rows; e.g., date, goldprice, Dowprice, altgoldmeasure, etc.
 
+Designing database table(s):
 
+First, we get date ranges for each of the (minimum) five pandemics.
 
-Design database table(s)
+We will work on etl.py to dump data into the MongoDB database with a row for each date.
+Some data munging in pandas may be needed.
+How will nulls be dealt with?
 
-Get date ranges for pandemics 
+We will create back end routes... 
+We will use the Flask library to create an app.py with routes (for pages).
+Route/Page ideas: current data, historical data, discussion/theory/methods, one for each pandemic, home
 
-Work on etl.py to dump data into  mongo with a row for each date 
-Some data munging in pandas may be needed 
-How are nulls deal with ? 
+The "Render" functions: 
+To "render" plots 
+To convert notebook into Python file with function 
+To create/load latest data page now
 
+Front-end: 
+HTML pages: layout, buttons 
+Must do the current data model first...
 
-Create back end routes 
-Flask app with routes : pages 
-Current data
-Historical data
-Discussion/theory/methods 
-Perhaps a page for each pandemic 
-Home
+Scientific Research Q: How will the data be analysed? 
 
-
-
-
-
-
-
-Render functions : 
-
-Render plots 
-
-Convert notebook into a python file with a function 
-
-Create latest data page now 
-
-
-
-Front end : 
-Html pages : layout : buttons 
-Do the current data model first 
-
-
-Scientific research : how will data be analysed? 
-
-Documentation 
-
-
-
-
+Documentation
 
 
 
