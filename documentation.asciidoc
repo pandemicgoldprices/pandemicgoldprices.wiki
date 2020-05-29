@@ -1,5 +1,10 @@
 documentation for project 👍 
 
+git clone to desktop
+cd repository 
+python app.py
+send browser to http://127.0.0.1:5000/ 
+
 Data Sources : 
 gold prices
 https://www.macrotrends.net/1333/historical-gold-prices-100-year-chart
