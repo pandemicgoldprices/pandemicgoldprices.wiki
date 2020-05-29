@@ -1,5 +1,9 @@
 Welcome to the "pandemicgoldprices" Wiki!
 
+group Trello 
+
+[trello board](https://trello.com/b/RUuhudYK/gold-or-bust)
+
 First, let's get everyone's availabilities.
 
 I think that we can get too caught up in the economics here... 
