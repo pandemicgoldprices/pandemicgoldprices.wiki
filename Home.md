@@ -1,21 +1,14 @@
 Welcome to the "pandemicgoldprices" Wiki!
 
-group Trello 
+Our Trello board: https://trello.com/b/RUuhudYK/gold-or-bust
 
-[trello board](https://trello.com/b/RUuhudYK/gold-or-bust)
+We had a habit in the beginning of getting too caught up in the economics... We think that our goal should be presenting as much relevant data as we can from different sources.
 
-First, let's get everyone's availabilities.
-
-I think that we can get too caught up in the economics here... 
-I think that our goal should be presenting as much relevant data from different sources.
-
-The reader can decide.
-
-Growth of DOW versus Growth of Gold 
+Dow Jones Industrial Average Performance vs. Gold (as an asset in a portfolio) Performance
 https://www.macrotrends.net/2608/gold-price-vs-stock-market-100-year-chart
-Analysis: Long-term, Gold underperforms the DOW on a return basis but is it a good hedge.
+Our analysis: Long-term, Gold underperforms the DOW on a return basis but is it a good hedge against it.
 
-Compile data
+Compiling data
 Sources: 
 Get pandemic data
 
@@ -47,10 +40,3 @@ Must do the current data model first...
 Scientific Research Q: How will the data be analysed? 
 
 Documentation
-
-
-
-
-
-
-
