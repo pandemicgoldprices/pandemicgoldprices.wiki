@@ -1,58 +1,47 @@
-documentation for project 👍 
+Documentation for Project:
 
-git clone to desktop
-cd repository 
-python app.py
-send browser to http://127.0.0.1:5000/ 
+"git clone" to PC
+"cd" to the local repository 
+"python app.py"
+Send browser to http://127.0.0.1:5000/ 
 
-Data Sources : 
-gold prices
+Data Sources: 
+Historical (Monthly) Gold Prices from:
 https://www.macrotrends.net/1333/historical-gold-prices-100-year-chart
-dow prices
+DJIA Monthly Prices:
 https://stooq.com/q/d/?s=^dji
 
-"It is a well established fact that gold (aurum) has been the preferred physical instrument used as a financial hedge against unpredictable financial downturn since the 18th century.  Our group mission is to demonstrate, the predictability of gold pricing by observing historical and extant data which shows the performance of gold on trading markets for at least four of the largest pandemics in human history. "
+Mission Statement:
+"It is a well-established fact that gold (Aurum) has been - as far back as the 18th century - the preferred financial instrument to hedge against unpredictable financial downturn. Our group wishes to demonstrate the relative predictability of gold's price as an asset by observing historical as well as extant data that shows the performance of gold during each of the last five largest pandemics in U.S. history."
+- Todd Franklin/Ognjen Strbanovic
 
 The following pandemics will be analysed:
-1918–1920: Spanish flu (H1N1)
-1957–1958: Asian flu (H2N2) 
-1968–1969: Hong Kong flu
-2009–2010: Swine flu (H1N1)
-2020: COVID-19
+1918–1920: Spanish Flu (H1N1)
+1957–1958: Asian Flu (H2N2)
+1968–1969: Hong Kong Flu
+2009–2010: Swine Flu (H1N1)
+2019-Present: COVID-19
 
-For each pandemic for a 4 year period ( ie 1918-1921 ) we will display:
-* gold prices will be plotted monthly
-* the dow will be plotted monthly 
-* the monthly ratio of the Dow Jones Industrial Average to the price of gold
-* change in dow for entire period verus change in gold for the entire period 
+For each pandemic, we will display:
+- Gold prices plotted monthly
+- DJIA prices plotted monthly 
+- the monthly ratio of the two above
+- the change in the DJIA for the entire period vs. the change in gold for the entire period
 
-a summary page will show the change in dow and the change in gold for all pandemics ( one for each 4 year period )
+The summary page will show the change in the DJIA and the change in the asset gold for all pandemics studied
 
-A page for covid will display current data drawn from the fred API 
+A page for COVID-19 will display current data drawn from the St. Louis Federal Reserve API
 
-BONUSES : 
-correlate changes with deaths 
-look at earlier pandemics like the black plague 
+BONUSES:
+Correlate change in price with change in pandemic deaths
 
 *METHODS*
+1. Initial data sourced was pasted into Excel spreadsheets and converted into CSV files
+2. Data then loaded into pandas DataFrames and compiled
+3. Data lastly stored in MongoDB database - one row for each month (function needed to retrieve data from our DB)
 
-Data sourced for history pasted into spreadsheets and converted into CSV files
-Data then loaded into pandas dataframe and compiled 
-Data then stored in mongodb database one row for each month 
-
-A function to retrieve the data from mongo 
-A function to make plots of data from a pandemic period 
-
-A flask app which creates routes 
-
-Webpages for each pandemic and javascript files to add buttons and then render plots with the buttons 
-
-A function to hit the fred API for latest covid data 
-a webpage to render the latest covid data 
-
-
-
-
-
-
-
+Additional:
+- A function to make data plots from specific pandemic period
+- A flask app which creates routes
+- Webpages for each pandemic and JavaScript files to add buttons and then render plots with said buttons
+- A function to hit the Fed API for latest COVID-19 data, and a webpage to render the most up-to-date data
