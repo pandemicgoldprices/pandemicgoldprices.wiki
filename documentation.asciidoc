@@ -1,28 +1,25 @@
-Documentation for Project:
-
+Documentation for Project:  
 "git clone" to PC
-"cd" to the local repository 
+"cd" to the local repository
 "python app.py"
-Send browser to http://127.0.0.1:5000/ 
+Send browser to http://127.0.0.1:5000/
 
-Data Sources: 
-Historical (Monthly) Gold Prices from:
-https://www.macrotrends.net/1333/historical-gold-prices-100-year-chart
-DJIA Monthly Prices:
-https://stooq.com/q/d/?s=^dji
+Data Sources:  
+Historical (Monthly) Gold Prices from: https://www.macrotrends.net/1333/historical-gold-prices-100-year-chart
+DJIA Monthly Prices: https://stooq.com/q/d/?s=^dji
 
-Mission Statement:
+Mission Statement:  
 "It is a well-established fact that gold (Aurum) has been - as far back as the 18th century - the preferred financial instrument to hedge against unpredictable financial downturn. Our group wishes to demonstrate the relative predictability of gold's price as an asset by observing historical as well as extant data that shows the performance of gold during each of the last five largest pandemics in U.S. history."
 - Todd Franklin/Ognjen Strbanovic
 
-The following pandemics will be analysed:
+The following pandemics will be analysed:  
 1918–1920: Spanish Flu (H1N1)
 1957–1958: Asian Flu (H2N2)
 1968–1969: Hong Kong Flu
 2009–2010: Swine Flu (H1N1)
 2019-Present: COVID-19
 
-For each pandemic, we will display:
+For each pandemic, we will display:  
 - Gold prices plotted monthly
 - DJIA prices plotted monthly 
 - the monthly ratio of the two above
@@ -32,15 +29,15 @@ The summary page will show the change in the DJIA and the change in the asset go
 
 A page for COVID-19 will display current data drawn from the St. Louis Federal Reserve API
 
-BONUSES:
+BONUSES:  
 Correlate change in price with change in pandemic deaths
 
-*METHODS*
+*METHODS*  
 1. Initial data sourced was pasted into Excel spreadsheets and converted into CSV files
 2. Data then loaded into pandas DataFrames and compiled
 3. Data lastly stored in MongoDB database - one row for each month (function needed to retrieve data from our DB)
 
-Additional:
+Additional:  
 - A function to make data plots from specific pandemic period
 - A flask app which creates routes
 - Webpages for each pandemic and JavaScript files to add buttons and then render plots with said buttons
