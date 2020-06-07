@@ -1,7 +1,7 @@
 Documentation for Project:  
-"git clone" to PC
-"cd" to the local repository
-"python app.py"
+"git clone" to PC  
+"cd" to the local repository  
+"python app.py"  
 Send browser to http://127.0.0.1:5000/
 
 Data Sources:  
@@ -13,19 +13,19 @@ Mission Statement:
 - Todd Franklin/Ognjen Strbanovic
 
 The following pandemics will be analysed:  
-1918–1920: Spanish Flu (H1N1)
-1957–1958: Asian Flu (H2N2)
-1968–1969: Hong Kong Flu
-2009–2010: Swine Flu (H1N1)
+1918–1920: Spanish Flu (H1N1)  
+1957–1958: Asian Flu (H2N2)  
+1968–1969: Hong Kong Flu  
+2009–2010: Swine Flu (H1N1)  
 2019-Present: COVID-19
 
 For each pandemic, we will display:  
-- Gold prices plotted monthly
-- DJIA prices plotted monthly 
-- the monthly ratio of the two above
+- Gold prices plotted monthly  
+- DJIA prices plotted monthly  
+- the monthly ratio of the two above  
 - the change in the DJIA for the entire period vs. the change in gold for the entire period
 
-The summary page will show the change in the DJIA and the change in the asset gold for all pandemics studied
+The summary page will show the change in the DJIA and the change in the asset gold for all pandemics studied.
 
 A page for COVID-19 will display current data drawn from the St. Louis Federal Reserve API
 
@@ -33,12 +33,12 @@ BONUSES:
 Correlate change in price with change in pandemic deaths
 
 *METHODS*  
-1. Initial data sourced was pasted into Excel spreadsheets and converted into CSV files
-2. Data then loaded into pandas DataFrames and compiled
+1. Initial data sourced was pasted into Excel spreadsheets and converted into CSV files  
+2. Data then loaded into pandas DataFrames and compiled  
 3. Data lastly stored in MongoDB database - one row for each month (function needed to retrieve data from our DB)
 
 Additional:  
-- A function to make data plots from specific pandemic period
-- A flask app which creates routes
-- Webpages for each pandemic and JavaScript files to add buttons and then render plots with said buttons
+- A function to make data plots from specific pandemic period  
+- A flask app which creates routes  
+- Webpages for each pandemic and JavaScript files to add buttons and then render plots with said buttons  
 - A function to hit the Fed API for latest COVID-19 data, and a webpage to render the most up-to-date data
